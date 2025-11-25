@@ -1,0 +1,84 @@
+/* Body & Canvas */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: black;
+    overflow: hidden;
+    color: #0ff;
+}
+
+canvas#rainCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+/* Mirror Container */
+.mirror-container {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    background: rgba(0, 0, 0, 0.4);
+    padding: 30px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Time & Date */
+.time {
+    font-size: 80px;
+    font-weight: bold;
+}
+
+.date {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Widgets */
+.widgets {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.widgets > div {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 15px;
+    border-radius: 10px;
+    min-width: 200px;
+    max-width: 300px;
+}
+
+h2 {
+    font-size: 22px;
+    border-bottom: 1px solid #0ff;
+    padding-bottom: 5px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+#quote-text {
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* Voice Status */
+.voice-status {
+    margin-top: 30px;
+    font-size: 20px;
+    color: #0f0;
+}

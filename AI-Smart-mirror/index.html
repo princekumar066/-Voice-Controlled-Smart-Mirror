@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Voice-Controlled Smart Mirror</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Canvas for Digital Rain -->
+    <canvas id="rainCanvas"></canvas>
+
+    <div class="mirror-container">
+        <div class="time" id="time"></div>
+        <div class="date" id="date"></div>
+
+        <div class="widgets">
+            <div class="weather" id="weather">
+                <span id="temp"></span> | <span id="condition"></span>
+            </div>
+
+            <div class="news" id="news">
+                <h2>News Headlines</h2>
+                <ul id="news-list"></ul>
+            </div>
+
+            <div class="calendar" id="calendar">
+                <h2>Calendar</h2>
+                <ul id="calendar-list"></ul>
+            </div>
+
+            <div class="reminders" id="reminders">
+                <h2>Reminders</h2>
+                <ul id="reminder-list"></ul>
+            </div>
+
+            <div class="quotes" id="quotes">
+                <h2>Quote of the Day</h2>
+                <p id="quote-text"></p>
+            </div>
+        </div>
+
+        <div class="voice-status" id="voice-status">Say "Hello Mirror"...</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
